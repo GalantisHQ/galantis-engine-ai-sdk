@@ -7,7 +7,7 @@ import type { MessageSendRequest, SentMessage } from 'galantis'
 import { z } from 'zod'
 
 /** What this package calls itself on each call. The version is that of package.json: a test holds them the same. */
-const CLIENT = 'ai-sdk/1.0.0'
+const CLIENT = 'ai-sdk/1.0.1'
 /** The `fetch` of the client this package makes. A client of your own calls under its own name. */
 const named: typeof fetch = (input, init) => {
   const headers = new Headers(init?.headers)

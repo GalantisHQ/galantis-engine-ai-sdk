@@ -1,5 +1,5 @@
 import { generateText, isStepCount } from 'ai';
-import { galantisTools } from '@galantis/ai-sdk';
+import { galantisTools } from '@galantis/engine-ai-sdk';
 
 const { text } = await generateText({
   model: 'anthropic/claude-sonnet-5.6',

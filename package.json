@@ -1,6 +1,6 @@
 {
-  "name": "@galantis/ai-sdk",
-  "version": "1.0.0",
+  "name": "@galantis/engine-ai-sdk",
+  "version": "1.0.1",
   "description": "Email tools for the AI SDK: your agent sends an email, finds it again and says whether it arrived.",
   "keywords": [
     "ai-sdk",
