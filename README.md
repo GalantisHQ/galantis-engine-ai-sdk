@@ -1,6 +1,12 @@
+[![Galantis Engine for the AI SDK](https://raw.githubusercontent.com/GalantisHQ/galantis-engine-ai-sdk/main/.github/cover.png)](https://www.galantis.com/engine/ai-sdk)
+
 # Galantis Engine for the AI SDK
 
-Your agent sends an email, finds it again and says whether it arrived.
+[![npm version](https://img.shields.io/npm/v/@galantis/ai-sdk?label=npm&color=143cff)](https://www.npmjs.com/package/@galantis/ai-sdk) [![License: MIT](https://img.shields.io/badge/license-MIT-143cff)](LICENSE)
+
+[Guide for the AI SDK](https://www.galantis.com/engine/ai-sdk) · [Documentation](https://www.galantis.com/engine/docs) · [Get an API key](https://console.engine.galantis.com/sign-up)
+
+Email tools for the [AI SDK](https://ai-sdk.dev). Your agent sends an email with [Galantis Engine](https://www.galantis.com/engine), finds it again and says whether it arrived.
 
 ```sh
 npm install @galantis/ai-sdk ai zod
@@ -74,4 +80,13 @@ These tools read no email that people send you. Subjects are marked as data for 
 
 `npm test` runs the tools through the AI SDK against a stand-in for the API. `npm run live` runs them against a test environment, with a sandbox key.
 
-MIT
+## Documentation and help
+
+- [Galantis Engine for the AI SDK](https://www.galantis.com/engine/ai-sdk): how it works, with examples
+- [Documentation](https://www.galantis.com/engine/docs) and [every error with its fix](https://www.galantis.com/engine/messaging/errors)
+- For AI assistants and coding agents: [llms.txt](https://www.galantis.com/engine/llms.txt). Every page of the documentation is also there as Markdown: add `.md` to its address
+- Questions: support@galantis.com, or [an issue on GitHub](https://github.com/GalantisHQ/galantis-engine-ai-sdk/issues)
+
+## License
+
+[MIT](LICENSE). Galantis is a trade name of DigiFist BV, Antwerp, Belgium. The AI SDK is made by Vercel. This package is made by Galantis.
