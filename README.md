@@ -12,7 +12,7 @@ Email tools for the [AI SDK](https://ai-sdk.dev). Your agent sends an email with
 npm install @galantis/ai-sdk ai zod
 ```
 
-Make a sandbox key in the console of [Galantis Engine](https://www.galantis.com/engine) and set it as `GALANTIS_API_KEY`. Then run your first agent:
+Make a sandbox key in the [console](https://console.engine.galantis.com/sign-up) and set it as `GALANTIS_API_KEY`. A model given by its name, as below, goes through Vercel's AI Gateway and needs `AI_GATEWAY_API_KEY` too. With a provider package, such as `@ai-sdk/anthropic`, you need the key of that provider. Then run your first agent:
 
 ```ts
 import { generateText, isStepCount } from 'ai';
