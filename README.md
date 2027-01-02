@@ -31,6 +31,16 @@ console.log(text);
 
 That address belongs to the sandbox and reaches nobody.
 
+## Test it on your own machine
+
+```bash
+npx mocksend run -- node agent.mjs
+```
+
+That is the agent above, saved as `agent.mjs`. The email lands in [Mocksend by Galantis Engine](https://github.com/GalantisHQ/galantis-engine-mocksend), and nobody gets it, so you need no `GALANTIS_API_KEY`. The question to your model goes out as always, with its own key.
+
+An app in a container, or in Bun or Deno, doesn't take part in this. It sends for real until you [set its address](https://github.com/GalantisHQ/galantis-engine-mocksend/blob/main/docs/connect-your-app.md).
+
 ## The tools
 
 | Tool | What it does |
